@@ -1,0 +1,11 @@
+# Local DSH Windows sandbox ACL repair artifacts (machine-specific, do not commit)
+acl-recovery/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
