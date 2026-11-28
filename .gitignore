@@ -1,6 +1,10 @@
 # Local DSH Windows sandbox ACL repair artifacts (machine-specific, do not commit)
 acl-recovery/
 
+# Local dev tooling for CRITICAL (Playwright / Pillow wheels, test temp profiles)
+.tools/
+.tmp/
+
 # Python
 __pycache__/
 *.pyc
